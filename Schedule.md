@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1><span>EdgeForge — Project Schedule</span></h1><h2><span>Project Board</span></h2><p><a href="https://chatgpt.com/g/g-p-6a2956ed68a48191b703121f590275c7-ultimate-embedded-system-project-stm32mp/c/GITHUB_PROJECT_URL"><span>Open GitHub Project Board</span></a></p><h2><span>Sprint Overview</span></h2>
+<!--StartFragment--><html><head></head><body><h1><span>EdgeForge — Project Schedule</span></h1><h2><span>Project Board</span></h2><p><a href=" COPY PROJECT BOARD HERE"><span>Open GitHub Project Board</span></a></p><h2><span>Sprint Overview</span></h2>
 
 Sprint   | Objective                                 | Estimated Effort | Status |
  -- | -- | -- | -- |
